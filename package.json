@@ -1,0 +1,12 @@
+{
+  "name": "soryan-kumar-personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal website for Soryan Kumar",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
